@@ -1,3 +1,3 @@
-# The Bike Project
+# Wingspan Raven
 
-A high-speed cargo bike optimized for long commutes.
+A high-speed electric bike optimized for long commutes.
